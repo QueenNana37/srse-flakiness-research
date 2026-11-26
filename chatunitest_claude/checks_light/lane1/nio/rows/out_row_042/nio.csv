@@ -1,0 +1,5 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.shardingsphere.elasticjob.infra.json.GsonFactory_registerTypeAdapter_0_0_Test#assertGetGson,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.infra.json.GsonFactory_registerTypeAdapter_0_0_Test#assertGetJsonParser,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.infra.json.GsonFactory_registerTypeAdapter_0_0_Test#assertPrivateConstructor,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.infra.json.GsonFactory_registerTypeAdapter_0_0_Test#assertRegisterTypeAdapter,testrunner,100,0,100,0,0,true,PASS;ERROR

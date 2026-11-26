@@ -1,0 +1,5 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.j256.ormlite.dao.RuntimeExceptionDao_updateRaw_60_0_Test#testUpdateRawReturnsZero,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_updateRaw_60_0_Test#testUpdateRawSuccess,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_updateRaw_60_0_Test#testUpdateRawThrowsSQLException,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_updateRaw_60_0_Test#testUpdateRawThrowsSQLExceptionWithNullStatement,own_junit5_runner,100,100,0,0,0,false,

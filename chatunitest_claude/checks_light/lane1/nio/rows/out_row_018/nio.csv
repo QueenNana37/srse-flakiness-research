@@ -1,0 +1,7 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+io.elasticjob.lite.internal.schedule.JobRegistry_getCurrentShardingTotalCount_8_0_Test#assertGetCurrentShardingTotalCountOverridden,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.internal.schedule.JobRegistry_getCurrentShardingTotalCount_8_0_Test#assertGetCurrentShardingTotalCountViaReflectionMap,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.internal.schedule.JobRegistry_getCurrentShardingTotalCount_8_0_Test#assertGetCurrentShardingTotalCountWhenAbsent,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.internal.schedule.JobRegistry_getCurrentShardingTotalCount_8_0_Test#assertGetCurrentShardingTotalCountWhenPresent,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.internal.schedule.JobRegistry_getCurrentShardingTotalCount_8_0_Test#assertGetCurrentShardingTotalCountWhenZero,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.internal.schedule.JobRegistry_getCurrentShardingTotalCount_8_0_Test#assertGetCurrentShardingTotalCountWithSingleton,testrunner,100,100,0,0,0,false,

@@ -1,0 +1,10 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testCancelWithDotDot,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testCancelWithSlash,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testEmptyMessage,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testFoundByFullName,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testFoundByPath,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testFoundBySimpleName,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testNotFound,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testNotFoundNoExporters,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.ChangeTelnetHandler_telnet_0_0_Test#testNullMessage,testrunner,100,100,0,0,0,false,

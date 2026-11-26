@@ -1,0 +1,7 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.j256.ormlite.dao.RuntimeExceptionDao_countOf_72_0_Test#testCountOfNullQuery,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_countOf_72_0_Test#testCountOfSuccess,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_countOf_72_0_Test#testCountOfThrowsSQLException,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_countOf_72_0_Test#testCountOfThrowsSQLExceptionNullQuery,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_countOf_72_0_Test#testCountOfZero,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_countOf_72_0_Test#testLogMessageViaReflection,own_junit5_runner,100,100,0,0,0,false,

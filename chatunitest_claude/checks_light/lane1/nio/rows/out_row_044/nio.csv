@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.shardingsphere.elasticjob.tracing.rdb.storage.RDBJobEventStorage_addJobStatusTraceEvent_17_0_Test#assertAddJobStatusTraceEventWithLongMessage,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.tracing.rdb.storage.RDBJobEventStorage_addJobStatusTraceEvent_17_0_Test#assertAddJobStatusTraceEventWithNonStagingStateAndExistingOriginal,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.tracing.rdb.storage.RDBJobEventStorage_addJobStatusTraceEvent_17_0_Test#assertAddJobStatusTraceEventWithNonStagingStateAndNoOriginal,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.tracing.rdb.storage.RDBJobEventStorage_addJobStatusTraceEvent_17_0_Test#assertAddJobStatusTraceEventWithNullMessage,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.tracing.rdb.storage.RDBJobEventStorage_addJobStatusTraceEvent_17_0_Test#assertAddJobStatusTraceEventWithSQLExceptionForNonStaging,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.tracing.rdb.storage.RDBJobEventStorage_addJobStatusTraceEvent_17_0_Test#assertAddJobStatusTraceEventWithSQLExceptionForStaging,testrunner,100,100,0,0,0,false,
+org.apache.shardingsphere.elasticjob.tracing.rdb.storage.RDBJobEventStorage_addJobStatusTraceEvent_17_0_Test#assertAddJobStatusTraceEventWithStagingState,testrunner,100,100,0,0,0,false,

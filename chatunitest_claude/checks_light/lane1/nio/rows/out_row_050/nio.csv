@@ -1,0 +1,6 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.camel.component.reactor.engine.ReactorStreamsService_to_17_0_Test#testServiceIsReactor,testrunner,100,100,0,0,0,false,
+org.apache.camel.component.reactor.engine.ReactorStreamsService_to_17_0_Test#testToReusesSameUri,testrunner,100,100,0,0,0,false,
+org.apache.camel.component.reactor.engine.ReactorStreamsService_to_17_0_Test#testToWithConversion,testrunner,100,100,0,0,0,false,
+org.apache.camel.component.reactor.engine.ReactorStreamsService_to_17_0_Test#testToWithMultipleItemsViaFlux,testrunner,100,100,0,0,0,false,
+org.apache.camel.component.reactor.engine.ReactorStreamsService_to_17_0_Test#testToWithStringType,testrunner,100,100,0,0,0,false,

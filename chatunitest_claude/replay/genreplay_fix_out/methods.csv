@@ -1,0 +1,5 @@
+id,zip,module,focal,test,outcome
+out_row_036,ormlitecore59309e5,.,com.j256.ormlite.table.SchemaUtils#dropSchema,com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaIgnoreErrorsFalse,passed
+out_row_036,ormlitecore59309e5,.,com.j256.ormlite.table.SchemaUtils#dropSchema,com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaIgnoreErrorsTrue,passed
+out_row_036,ormlitecore59309e5,.,com.j256.ormlite.table.SchemaUtils#dropSchema,com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaNoFieldsThrows,failed
+out_row_036,ormlitecore59309e5,.,com.j256.ormlite.table.SchemaUtils#dropSchema,com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testPrivateConstructor,passed

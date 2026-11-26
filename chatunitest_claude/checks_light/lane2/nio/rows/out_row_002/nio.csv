@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.sap.scimono.client.query.ResourcePageQuery_identityPageQuery_2_0_Test#constructorCreatesEmptyQueryParams,own_junit5_runner,100,100,0,0,0,false,
+com.sap.scimono.client.query.ResourcePageQuery_identityPageQuery_2_0_Test#defaultCountConstantValue,own_junit5_runner,100,100,0,0,0,false,
+com.sap.scimono.client.query.ResourcePageQuery_identityPageQuery_2_0_Test#identityPageQueriesDoNotShareState,own_junit5_runner,100,100,0,0,0,false,
+com.sap.scimono.client.query.ResourcePageQuery_identityPageQuery_2_0_Test#identityPageQueryCanOverrideDefaults,own_junit5_runner,100,100,0,0,0,false,
+com.sap.scimono.client.query.ResourcePageQuery_identityPageQuery_2_0_Test#identityPageQueryReturnsNewInstanceEachTime,own_junit5_runner,100,100,0,0,0,false,
+com.sap.scimono.client.query.ResourcePageQuery_identityPageQuery_2_0_Test#identityPageQueryReturnsNonNull,own_junit5_runner,100,100,0,0,0,false,
+com.sap.scimono.client.query.ResourcePageQuery_identityPageQuery_2_0_Test#identityPageQuerySetsDefaultStartIdAndCount,own_junit5_runner,100,100,0,0,0,false,

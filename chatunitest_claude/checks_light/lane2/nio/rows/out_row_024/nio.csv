@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.j256.ormlite.dao.RuntimeExceptionDao_callBatchTasks_63_0_Test#testCallBatchTasksGenericException,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_callBatchTasks_63_0_Test#testCallBatchTasksNullCallableThrows,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_callBatchTasks_63_0_Test#testCallBatchTasksReturnsNull,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_callBatchTasks_63_0_Test#testCallBatchTasksRuntimeExceptionWrapped,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_callBatchTasks_63_0_Test#testCallBatchTasksSqlException,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_callBatchTasks_63_0_Test#testCallBatchTasksSuccess,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_callBatchTasks_63_0_Test#testLogMessageViaReflection,own_junit5_runner,100,100,0,0,0,false,

@@ -1,0 +1,3 @@
+test,type,generated,suspected_generated_polluters
+org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDefaultDirectoryManagerPath,OD,false,
+org.wikidata.wdtk.util.DirectoryManagerFactoryTest.createDirectoryManagerIoException,OD,false,

@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaDirectMatchesClassVersion,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaErrorIgnored,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaErrorThrown,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaNullConnectionSource,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaSuccess,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaSuccessIgnoreErrors,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testPrivateConstructor,own_junit5_runner,100,100,0,0,0,false,

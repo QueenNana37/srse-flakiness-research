@@ -1,0 +1,10 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testClientThrowsIOException,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testEmptyAppId,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testEmptyStringClusterAndNamespace,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testFindItemsByNamespaceWithDefaults,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testFindItemsByNamespaceWithExplicitValues,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testHttpErrorStatus,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testNegativePage,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testNullEnv,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.openapi.client.service.ItemOpenApiService_findItemsByNamespace_5_0_Test#testZeroSize,testrunner,100,100,0,0,0,false,

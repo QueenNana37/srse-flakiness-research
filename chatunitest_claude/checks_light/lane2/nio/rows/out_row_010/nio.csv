@@ -1,0 +1,6 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.servicecomb.foundation.vertx.http.AbstractHttpServletRequest_setAttribute_19_0_Test#testSetAttribute,own_junit5_runner,100,100,0,0,0,false,
+org.apache.servicecomb.foundation.vertx.http.AbstractHttpServletRequest_setAttribute_19_0_Test#testSetAttributeMultipleAndNames,own_junit5_runner,100,100,0,0,0,false,
+org.apache.servicecomb.foundation.vertx.http.AbstractHttpServletRequest_setAttribute_19_0_Test#testSetAttributeNullName,own_junit5_runner,100,100,0,0,0,false,
+org.apache.servicecomb.foundation.vertx.http.AbstractHttpServletRequest_setAttribute_19_0_Test#testSetAttributeNullValue,own_junit5_runner,100,100,0,0,0,false,
+org.apache.servicecomb.foundation.vertx.http.AbstractHttpServletRequest_setAttribute_19_0_Test#testSetAttributeOverride,own_junit5_runner,100,100,0,0,0,false,

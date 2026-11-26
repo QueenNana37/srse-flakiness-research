@@ -1,0 +1,13 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testPrivateConstructor,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonBoolean,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonCyclicFallsBackToSafe,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonEmptyList,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonEmptyMap,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonList,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonMap,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonNested,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonNull,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonNumber,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonSameAsNonPretty,own_junit5_runner,100,100,0,0,0,false,
+com.intuit.karate.JsonUtils_toJson_2_0_Test#testToJsonString,own_junit5_runner,100,100,0,0,0,false,

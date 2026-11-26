@@ -1,0 +1,6 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+io.elasticjob.lite.reg.zookeeper.ZookeeperRegistryCenter_persistSequential_12_0_Test#assertPersistSequentialSuccess,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.reg.zookeeper.ZookeeperRegistryCenter_persistSequential_12_0_Test#assertPersistSequentialWithIgnoredException,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.reg.zookeeper.ZookeeperRegistryCenter_persistSequential_12_0_Test#assertPersistSequentialWithInterruptedException,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.reg.zookeeper.ZookeeperRegistryCenter_persistSequential_12_0_Test#assertPersistSequentialWithNullValue,testrunner,100,100,0,0,0,false,
+io.elasticjob.lite.reg.zookeeper.ZookeeperRegistryCenter_persistSequential_12_0_Test#assertPersistSequentialWithOtherException,testrunner,100,100,0,0,0,false,

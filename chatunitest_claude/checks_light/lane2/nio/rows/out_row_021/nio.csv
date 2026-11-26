@@ -1,0 +1,7 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+net.sf.marineapi.ais.parser.AISMessageFactory_create_0_0_Test#testCreateConstructorFailure,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.parser.AISMessageFactory_create_0_0_Test#testCreateMultiFragmentType5,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.parser.AISMessageFactory_create_0_0_Test#testCreateSingleFragmentType1,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.parser.AISMessageFactory_create_0_0_Test#testCreateUnsupportedMessageType,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.parser.AISMessageFactory_create_0_0_Test#testCreateWrongFragmentOrder,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.parser.AISMessageFactory_create_0_0_Test#testGetInstanceSingleton,testrunner,100,100,0,0,0,false,

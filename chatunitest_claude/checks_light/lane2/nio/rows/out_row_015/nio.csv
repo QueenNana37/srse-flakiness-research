@@ -1,0 +1,9 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.epam.eco.schemacatalog.store.metadata.InheritingMetadataContainer_remove_4_0_Test#testGetSubject,testrunner,100,100,0,0,0,false,
+com.epam.eco.schemacatalog.store.metadata.InheritingMetadataContainer_remove_4_0_Test#testRemoveExisting,testrunner,100,100,0,0,0,false,
+com.epam.eco.schemacatalog.store.metadata.InheritingMetadataContainer_remove_4_0_Test#testRemoveFromEmptyContainer,testrunner,100,100,0,0,0,false,
+com.epam.eco.schemacatalog.store.metadata.InheritingMetadataContainer_remove_4_0_Test#testRemoveKeyWithWrongSubject,testrunner,100,100,0,0,0,false,
+com.epam.eco.schemacatalog.store.metadata.InheritingMetadataContainer_remove_4_0_Test#testRemoveNullKey,testrunner,100,100,0,0,0,false,
+com.epam.eco.schemacatalog.store.metadata.InheritingMetadataContainer_remove_4_0_Test#testRemoveOverridingVersion,testrunner,100,100,0,0,0,false,
+com.epam.eco.schemacatalog.store.metadata.InheritingMetadataContainer_remove_4_0_Test#testRemoveParentVersion,testrunner,100,100,0,0,0,false,
+com.epam.eco.schemacatalog.store.metadata.InheritingMetadataContainer_remove_4_0_Test#testRemoveVersionPresentButKeyAbsent,testrunner,100,100,0,0,0,false,

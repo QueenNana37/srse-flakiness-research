@@ -1,0 +1,9 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.shenyu.admin.service.register.ShenyuClientRegisterDivideServiceImpl_buildHandle_4_0_Test#testBuildHandleDeletedEventDoSubmitTrue,own_junit5_runner,100,100,0,0,0,false,
+org.apache.shenyu.admin.service.register.ShenyuClientRegisterDivideServiceImpl_buildHandle_4_0_Test#testBuildHandleDeletedEventEmptyExist,own_junit5_runner,100,100,0,0,0,false,
+org.apache.shenyu.admin.service.register.ShenyuClientRegisterDivideServiceImpl_buildHandle_4_0_Test#testBuildHandleDeletedEventWithExist,own_junit5_runner,100,100,0,0,0,false,
+org.apache.shenyu.admin.service.register.ShenyuClientRegisterDivideServiceImpl_buildHandle_4_0_Test#testBuildHandleDoSubmitTrue,own_junit5_runner,100,100,0,0,0,false,
+org.apache.shenyu.admin.service.register.ShenyuClientRegisterDivideServiceImpl_buildHandle_4_0_Test#testBuildHandleEmptyExistList,own_junit5_runner,100,100,0,0,0,false,
+org.apache.shenyu.admin.service.register.ShenyuClientRegisterDivideServiceImpl_buildHandle_4_0_Test#testBuildHandleExistListSameUpstream,own_junit5_runner,100,100,0,0,0,false,
+org.apache.shenyu.admin.service.register.ShenyuClientRegisterDivideServiceImpl_buildHandle_4_0_Test#testBuildHandleExistListWithDiff,own_junit5_runner,100,100,0,0,0,false,
+org.apache.shenyu.admin.service.register.ShenyuClientRegisterDivideServiceImpl_buildHandle_4_0_Test#testBuildHandleNullHandle,own_junit5_runner,100,100,0,0,0,false,

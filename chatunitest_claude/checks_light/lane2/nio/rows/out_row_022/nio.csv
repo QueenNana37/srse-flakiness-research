@@ -1,0 +1,4 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.j256.ormlite.dao.RuntimeExceptionDao_assignEmptyForeignCollection_73_0_Test#testAssignEmptyForeignCollectionNullArgs,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_assignEmptyForeignCollection_73_0_Test#testAssignEmptyForeignCollectionSuccess,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_assignEmptyForeignCollection_73_0_Test#testAssignEmptyForeignCollectionThrows,own_junit5_runner,100,100,0,0,0,false,

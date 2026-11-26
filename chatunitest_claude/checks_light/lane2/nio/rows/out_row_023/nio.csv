@@ -1,0 +1,12 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testAnyListenerReceivesAll,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testExplicitTypeConstructor,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testIncompleteSequenceNoMessage,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testLastFragmentWithoutFirstIgnored,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testMultiFragmentMatchingType,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testMultiFragmentNonMatchingType,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testQueueClearedOnFirstFragment,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testResolvedTypeConstructor,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testSingleFragmentMatchingType,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testSingleFragmentNonMatchingType,testrunner,100,100,0,0,0,false,
+net.sf.marineapi.ais.event.AbstractAISMessageListener_sentenceRead_0_0_Test#testUnsupportedMessageTypeIgnored,testrunner,100,100,0,0,0,false,

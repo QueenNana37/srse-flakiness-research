@@ -1,0 +1,11 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testEmptyMessageNoServers,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testIllegalPort,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testIllegalPortWithDetail,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testListPorts,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testListPortsDetail,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testNoSuchPort,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testNoSuchPortNoServers,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testPortConnections,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testPortConnectionsDetail,testrunner,100,100,0,0,0,false,
+org.apache.dubbo.rpc.protocol.dubbo.telnet.PortTelnetHandler_telnet_0_0_Test#testPortNoConnections,testrunner,100,100,0,0,0,false,

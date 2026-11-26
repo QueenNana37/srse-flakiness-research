@@ -1,0 +1,10 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testAllNeverRestartPolicy,testrunner,100,100,0,0,0,false,
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testEmptyAmHost,testrunner,100,100,0,0,0,false,
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testExpressUpgrading,testrunner,100,100,0,0,0,false,
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testResponseError,testrunner,100,100,0,0,0,false,
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testSameVersion,testrunner,100,100,0,0,0,false,
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testServiceNotStable,testrunner,100,100,0,0,0,false,
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testUpgradeDisabled,testrunner,100,100,0,0,0,false,
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testUpgradingAutoFinalize,testrunner,100,100,0,0,0,false,
+org.apache.hadoop.yarn.service.client.ServiceClient_actionUpgradeExpress_7_0_Test#testUpgradingPlain,testrunner,100,100,0,0,0,false,
