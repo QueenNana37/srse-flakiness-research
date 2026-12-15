@@ -1,0 +1,6 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.j256.ormlite.dao.RuntimeExceptionDao_closeLastIterator_35_0_Test#testCloseLastIteratorSuccess,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_closeLastIterator_35_0_Test#testCloseLastIteratorThrowsIOException,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_closeLastIterator_35_0_Test#testCloseLastIteratorThrowsRuntimeException,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_closeLastIterator_35_0_Test#testCloseLastIteratorThrowsSqlException,own_junit5_runner,100,100,0,0,0,false,
+com.j256.ormlite.dao.RuntimeExceptionDao_closeLastIterator_35_0_Test#testLogMessageViaReflection,own_junit5_runner,100,100,0,0,0,false,

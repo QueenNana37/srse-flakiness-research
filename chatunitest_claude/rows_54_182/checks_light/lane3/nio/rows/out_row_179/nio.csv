@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#domainNameSelector_producesRequest,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#emptySelector_producesJsonObject,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#requestIsRepeatable,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#sameSelectorsProduceSameRequest,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#selectorWithKeyAndValues_includesKey,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#selectorWithNestedSelector_includesChildren,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#selectorWithValues_includesValuesInFields,own_junit5_runner,100,100,0,0,0,false,

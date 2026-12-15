@@ -1,0 +1,13 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testAsyncResumingInvocation,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testConfigurationExceptionDevMode,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testConfigurationExceptionNotDevMode,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testExceptionDevMode,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testExceptionHandleException,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testExceptionRethrownAsServletException,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testExecutedInvocationCreatesNewProxy,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testExistingStackOnRequest,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testMappingWithResult,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testNoActionContextThrowsServletException,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testNullStackNoContextStack,testrunner,100,100,0,0,0,false,
+org.apache.struts2.dispatcher.Dispatcher_serviceAction_33_0_Test#testNullStackUsesContextStack,testrunner,100,100,0,0,0,false,

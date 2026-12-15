@@ -1,0 +1,6 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.skywalking.apm.util.ConfigInitializer_initialize_0_0_Test#testInitializeAllTypes,testrunner,100,100,0,0,0,false,
+org.apache.skywalking.apm.util.ConfigInitializer_initialize_0_0_Test#testInitializeEmptyClass,testrunner,100,100,0,0,0,false,
+org.apache.skywalking.apm.util.ConfigInitializer_initialize_0_0_Test#testInitializeOnlyNestedLevel,testrunner,100,100,0,0,0,false,
+org.apache.skywalking.apm.util.ConfigInitializer_initialize_0_0_Test#testInitializeUnrelatedKeysIgnored,testrunner,100,100,0,0,0,false,
+org.apache.skywalking.apm.util.ConfigInitializer_initialize_0_0_Test#testInitializeWithEmptyProperties,testrunner,100,100,0,0,0,false,

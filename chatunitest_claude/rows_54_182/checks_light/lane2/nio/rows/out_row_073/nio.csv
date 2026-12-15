@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.struts2.rest.handler.JacksonXmlHandler_fromObject_1_0_Test#testFromObjectListBean,testrunner,100,100,0,0,0,false,
+org.apache.struts2.rest.handler.JacksonXmlHandler_fromObject_1_0_Test#testFromObjectNullFieldValue,testrunner,100,100,0,0,0,false,
+org.apache.struts2.rest.handler.JacksonXmlHandler_fromObject_1_0_Test#testFromObjectNullObject,testrunner,100,100,0,0,0,false,
+org.apache.struts2.rest.handler.JacksonXmlHandler_fromObject_1_0_Test#testFromObjectReturnsNullConsistently,testrunner,100,100,0,0,0,false,
+org.apache.struts2.rest.handler.JacksonXmlHandler_fromObject_1_0_Test#testFromObjectSimpleBean,testrunner,100,100,0,0,0,false,
+org.apache.struts2.rest.handler.JacksonXmlHandler_fromObject_1_0_Test#testFromObjectString,testrunner,100,100,0,0,0,false,
+org.apache.struts2.rest.handler.JacksonXmlHandler_fromObject_1_0_Test#testFromObjectWriterThrows,testrunner,100,100,0,0,0,false,

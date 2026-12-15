@@ -1,0 +1,2 @@
+id,zip,module,test,generated,idflakies_type,category,victim,brittle,polluter,state_setter,polluter_generated,state_setter_generated,alone,with_candidates,full_order,repeat,maven_calls,note
+out_row_077,biojava=biojava-structure=65ad15f,biojava-structure,org.biojava.nbio.structure.io.mmtf.TestMmtfRoundTrip#testStructWithBranchedEntitiesRoundTrip,false,OD,not_by_generated,,,,,,,passed,,,,1,T passed alone; no generated test ran before it only in iDFlakies' failing order

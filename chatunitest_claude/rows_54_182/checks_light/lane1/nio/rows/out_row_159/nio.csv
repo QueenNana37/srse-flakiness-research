@@ -1,0 +1,7 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+io.quarkus.registry.catalog.PlatformCatalog_fromFile_7_0_Test#testFromFileInvalidJson,own_junit5_runner,100,100,0,0,0,false,
+io.quarkus.registry.catalog.PlatformCatalog_fromFile_7_0_Test#testFromFileNonExistent,own_junit5_runner,100,100,0,0,0,false,
+io.quarkus.registry.catalog.PlatformCatalog_fromFile_7_0_Test#testFromFileWithEmptyObject,own_junit5_runner,100,100,0,0,0,false,
+io.quarkus.registry.catalog.PlatformCatalog_fromFile_7_0_Test#testFromFileWithMetadata,own_junit5_runner,100,100,0,0,0,false,
+io.quarkus.registry.catalog.PlatformCatalog_fromFile_7_0_Test#testFromFileWithNullContentReturnsEmptyCatalog,own_junit5_runner,100,100,0,0,0,false,
+io.quarkus.registry.catalog.PlatformCatalog_fromFile_7_0_Test#testFromFileWithPlatforms,own_junit5_runner,100,100,0,0,0,false,

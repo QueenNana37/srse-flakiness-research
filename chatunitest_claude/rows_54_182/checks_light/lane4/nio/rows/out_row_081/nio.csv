@@ -1,0 +1,5 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.ericsson.bss.cassandra.ecchronos.core.repair.state.RepairStateImpl_getSnapshot_1_0_Test#testGetSnapshotIsStable,testrunner,100,100,0,0,0,false,
+com.ericsson.bss.cassandra.ecchronos.core.repair.state.RepairStateImpl_getSnapshot_1_0_Test#testGetSnapshotReflectsUpdatedReference,testrunner,100,100,0,0,0,false,
+com.ericsson.bss.cassandra.ecchronos.core.repair.state.RepairStateImpl_getSnapshot_1_0_Test#testGetSnapshotReturnsStoredSnapshot,testrunner,100,100,0,0,0,false,
+com.ericsson.bss.cassandra.ecchronos.core.repair.state.RepairStateImpl_getSnapshot_1_0_Test#testGetSnapshotWhenNull,testrunner,100,100,0,0,0,false,

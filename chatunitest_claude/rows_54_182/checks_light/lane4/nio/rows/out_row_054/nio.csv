@@ -1,0 +1,7 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.yahoo.elide.jsonapi.JsonApiMapper_writeJsonApiDocument_1_0_Test#testWriteDelegatesToObjectMapper,own_junit5_runner,100,100,0,0,0,false,
+com.yahoo.elide.jsonapi.JsonApiMapper_writeJsonApiDocument_1_0_Test#testWriteEmptyJsonApiDocument,own_junit5_runner,100,100,0,0,0,false,
+com.yahoo.elide.jsonapi.JsonApiMapper_writeJsonApiDocument_1_0_Test#testWriteMapWithRealMapper,own_junit5_runner,100,100,0,0,0,false,
+com.yahoo.elide.jsonapi.JsonApiMapper_writeJsonApiDocument_1_0_Test#testWriteNull,own_junit5_runner,100,100,0,0,0,false,
+com.yahoo.elide.jsonapi.JsonApiMapper_writeJsonApiDocument_1_0_Test#testWritePropagatesException,own_junit5_runner,100,100,0,0,0,false,
+com.yahoo.elide.jsonapi.JsonApiMapper_writeJsonApiDocument_1_0_Test#testWriteString,own_junit5_runner,100,100,0,0,0,false,

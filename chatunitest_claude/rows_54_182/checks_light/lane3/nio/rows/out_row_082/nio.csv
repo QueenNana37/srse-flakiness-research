@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.sap.oss.phosphor.fosstars.data.artifact.VulnerabilitiesFromOwaspDependencyCheck_update_5_0_Test#testDependenciesWithVulnerabilities,testrunner,100,100,0,0,0,false,
+com.sap.oss.phosphor.fosstars.data.artifact.VulnerabilitiesFromOwaspDependencyCheck_update_5_0_Test#testEmptyDependencies,testrunner,100,100,0,0,0,false,
+com.sap.oss.phosphor.fosstars.data.artifact.VulnerabilitiesFromOwaspDependencyCheck_update_5_0_Test#testNoVersion,testrunner,100,100,0,0,0,false,
+com.sap.oss.phosphor.fosstars.data.artifact.VulnerabilitiesFromOwaspDependencyCheck_update_5_0_Test#testNullValues,testrunner,100,100,0,0,0,false,
+com.sap.oss.phosphor.fosstars.data.artifact.VulnerabilitiesFromOwaspDependencyCheck_update_5_0_Test#testScanReturnsEmpty,testrunner,100,100,0,0,0,false,
+com.sap.oss.phosphor.fosstars.data.artifact.VulnerabilitiesFromOwaspDependencyCheck_update_5_0_Test#testScanReturnsEntryWithNullDependencies,testrunner,100,100,0,0,0,false,
+com.sap.oss.phosphor.fosstars.data.artifact.VulnerabilitiesFromOwaspDependencyCheck_update_5_0_Test#testWrongSubjectType,testrunner,100,100,0,0,0,false,

@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.cloudera.oryx.common.text.TextUtils_joinJSON_9_0_Test#testJoinJSONEmpty,testrunner,100,100,0,0,0,false,
+com.cloudera.oryx.common.text.TextUtils_joinJSON_9_0_Test#testJoinJSONEscaping,testrunner,100,100,0,0,0,false,
+com.cloudera.oryx.common.text.TextUtils_joinJSON_9_0_Test#testJoinJSONMixed,testrunner,100,100,0,0,0,false,
+com.cloudera.oryx.common.text.TextUtils_joinJSON_9_0_Test#testJoinJSONNested,testrunner,100,100,0,0,0,false,
+com.cloudera.oryx.common.text.TextUtils_joinJSON_9_0_Test#testJoinJSONStrings,testrunner,100,100,0,0,0,false,
+com.cloudera.oryx.common.text.TextUtils_joinJSON_9_0_Test#testJoinJSONUnserializable,testrunner,100,100,0,0,0,false,
+com.cloudera.oryx.common.text.TextUtils_joinJSON_9_0_Test#testPrivateConstructor,testrunner,100,100,0,0,0,false,

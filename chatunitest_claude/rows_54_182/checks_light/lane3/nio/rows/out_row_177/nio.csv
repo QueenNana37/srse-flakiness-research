@@ -1,0 +1,10 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testGetMapper,testrunner,100,100,0,0,0,false,
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testToJsonAlwaysInclude,testrunner,100,100,0,0,0,false,
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testToJsonBean,testrunner,100,100,0,0,0,false,
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testToJsonIOException,testrunner,100,100,0,0,0,false,
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testToJsonInstance,testrunner,100,100,0,0,0,false,
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testToJsonListAndMap,testrunner,100,100,0,0,0,false,
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testToJsonNonNullInclude,testrunner,100,100,0,0,0,false,
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testToJsonNullObject,testrunner,100,100,0,0,0,false,
+com.vip.vjtools.vjkit.mapper.JsonMapper_toJson_3_0_Test#testToJsonString,testrunner,100,100,0,0,0,false,

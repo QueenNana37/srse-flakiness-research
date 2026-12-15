@@ -1,0 +1,7 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.opengamma.strata.data.scenario.ExtendedScenarioMarketData_of_0_0_Test#test_of_nullId,own_junit5_runner,100,100,0,0,0,false,
+com.opengamma.strata.data.scenario.ExtendedScenarioMarketData_of_0_0_Test#test_of_nullUnderlying,own_junit5_runner,100,100,0,0,0,false,
+com.opengamma.strata.data.scenario.ExtendedScenarioMarketData_of_0_0_Test#test_of_nullValue,own_junit5_runner,100,100,0,0,0,false,
+com.opengamma.strata.data.scenario.ExtendedScenarioMarketData_of_0_0_Test#test_of_scenarioCountMismatch,own_junit5_runner,100,100,0,0,0,false,
+com.opengamma.strata.data.scenario.ExtendedScenarioMarketData_of_0_0_Test#test_of_scenarioValueMatching,own_junit5_runner,100,100,0,0,0,false,
+com.opengamma.strata.data.scenario.ExtendedScenarioMarketData_of_0_0_Test#test_of_singleValue,own_junit5_runner,100,100,0,0,0,false,

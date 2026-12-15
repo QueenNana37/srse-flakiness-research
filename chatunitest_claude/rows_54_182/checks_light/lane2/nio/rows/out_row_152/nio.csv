@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.pac4j.oauth.profile.JsonHelper_toJSONString_3_0_Test#testGetMapper,testrunner,100,0,0,100,0,inconclusive,no testrunner result
+org.pac4j.oauth.profile.JsonHelper_toJSONString_3_0_Test#testPrivateConstructor,testrunner,100,0,0,100,0,inconclusive,no testrunner result
+org.pac4j.oauth.profile.JsonHelper_toJSONString_3_0_Test#testToJSONStringBean,testrunner,100,0,0,100,0,inconclusive,no testrunner result
+org.pac4j.oauth.profile.JsonHelper_toJSONString_3_0_Test#testToJSONStringException,testrunner,100,0,0,100,0,inconclusive,no testrunner result
+org.pac4j.oauth.profile.JsonHelper_toJSONString_3_0_Test#testToJSONStringMap,testrunner,100,0,0,100,0,inconclusive,no testrunner result
+org.pac4j.oauth.profile.JsonHelper_toJSONString_3_0_Test#testToJSONStringNull,testrunner,100,0,0,100,0,inconclusive,no testrunner result
+org.pac4j.oauth.profile.JsonHelper_toJSONString_3_0_Test#testToJSONStringString,testrunner,100,0,0,100,0,inconclusive,no testrunner result

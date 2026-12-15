@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.ctrip.framework.apollo.configservice.service.AppNamespaceServiceWithCache_findByAppIdAndNamespace_1_0_Test#testEmptyAppId,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.configservice.service.AppNamespaceServiceWithCache_findByAppIdAndNamespace_1_0_Test#testEmptyNamespace,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.configservice.service.AppNamespaceServiceWithCache_findByAppIdAndNamespace_1_0_Test#testFindCaseInsensitive,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.configservice.service.AppNamespaceServiceWithCache_findByAppIdAndNamespace_1_0_Test#testFindExisting,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.configservice.service.AppNamespaceServiceWithCache_findByAppIdAndNamespace_1_0_Test#testFindNotExisting,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.configservice.service.AppNamespaceServiceWithCache_findByAppIdAndNamespace_1_0_Test#testNullAppId,testrunner,100,100,0,0,0,false,
+com.ctrip.framework.apollo.configservice.service.AppNamespaceServiceWithCache_findByAppIdAndNamespace_1_0_Test#testNullNamespace,testrunner,100,100,0,0,0,false,

@@ -1,0 +1,7 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+cz.habarta.typescript.generator.ext.EnumConstantsExtension_emitElements_1_0_Test#testEmptyEnums,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.ext.EnumConstantsExtension_emitElements_1_0_Test#testEnumWithoutMembers,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.ext.EnumConstantsExtension_emitElements_1_0_Test#testGetFeatures,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.ext.EnumConstantsExtension_emitElements_1_0_Test#testMultipleEnumsSorted,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.ext.EnumConstantsExtension_emitElements_1_0_Test#testWithExportKeyword,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.ext.EnumConstantsExtension_emitElements_1_0_Test#testWithoutExportKeyword,testrunner,100,100,0,0,0,false,

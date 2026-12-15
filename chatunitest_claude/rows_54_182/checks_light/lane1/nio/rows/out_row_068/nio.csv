@@ -1,0 +1,9 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+uk.gov.gchq.gaffer.commonutil.OneOrMore_addAll_1_0_Test#shouldAddDuplicatesToEmptyWithoutDeduplication,own_junit5_runner,100,100,0,0,0,false,
+uk.gov.gchq.gaffer.commonutil.OneOrMore_addAll_1_0_Test#shouldAddDuplicatesWithoutDeduplication,own_junit5_runner,100,100,0,0,0,false,
+uk.gov.gchq.gaffer.commonutil.OneOrMore_addAll_1_0_Test#shouldAddMultipleDistinctItemsWithDeduplication,own_junit5_runner,100,100,0,0,0,false,
+uk.gov.gchq.gaffer.commonutil.OneOrMore_addAll_1_0_Test#shouldAddSingleItemToEmpty,own_junit5_runner,100,100,0,0,0,false,
+uk.gov.gchq.gaffer.commonutil.OneOrMore_addAll_1_0_Test#shouldReturnFalseWhenAddingEmptyCollection,own_junit5_runner,100,100,0,0,0,false,
+uk.gov.gchq.gaffer.commonutil.OneOrMore_addAll_1_0_Test#shouldReturnFalseWhenAllItemsAreDuplicatesInCollection,own_junit5_runner,100,100,0,0,0,false,
+uk.gov.gchq.gaffer.commonutil.OneOrMore_addAll_1_0_Test#shouldReturnFalseWhenAllItemsAreDuplicatesOfSingleItem,own_junit5_runner,100,100,0,0,0,false,
+uk.gov.gchq.gaffer.commonutil.OneOrMore_addAll_1_0_Test#shouldReturnTrueWhenSomeItemsAreNewWithDeduplication,own_junit5_runner,100,100,0,0,0,false,

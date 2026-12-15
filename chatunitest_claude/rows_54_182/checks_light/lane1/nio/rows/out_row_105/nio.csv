@@ -1,0 +1,9 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+io.moquette.broker.MemoryRetainedRepository_retainedOnTopic_3_0_Test#emptyStorageReturnsEmptyList,own_junit5_runner,100,100,0,0,0,false,
+io.moquette.broker.MemoryRetainedRepository_retainedOnTopic_3_0_Test#exactMatchIsReturned,own_junit5_runner,100,100,0,0,0,false,
+io.moquette.broker.MemoryRetainedRepository_retainedOnTopic_3_0_Test#longerStoredTopicDoesNotMatchExact,own_junit5_runner,100,100,0,0,0,false,
+io.moquette.broker.MemoryRetainedRepository_retainedOnTopic_3_0_Test#mixedMatchingAndNonMatching,own_junit5_runner,100,100,0,0,0,false,
+io.moquette.broker.MemoryRetainedRepository_retainedOnTopic_3_0_Test#multiLevelWildcardMatchesMany,own_junit5_runner,100,100,0,0,0,false,
+io.moquette.broker.MemoryRetainedRepository_retainedOnTopic_3_0_Test#nonMatchingIsNotReturned,own_junit5_runner,100,100,0,0,0,false,
+io.moquette.broker.MemoryRetainedRepository_retainedOnTopic_3_0_Test#shorterStoredTopicDoesNotMatch,own_junit5_runner,100,100,0,0,0,false,
+io.moquette.broker.MemoryRetainedRepository_retainedOnTopic_3_0_Test#singleLevelWildcardMatchesOnlyOneLevel,own_junit5_runner,100,100,0,0,0,false,

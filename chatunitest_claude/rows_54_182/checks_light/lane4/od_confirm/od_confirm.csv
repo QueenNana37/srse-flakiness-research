@@ -1,0 +1,7 @@
+id,zip,module,test,generated,idflakies_type,category,victim,brittle,polluter,state_setter,polluter_generated,state_setter_generated,alone,with_candidates,full_order,repeat,maven_calls,note
+out_row_057,jnrposixd9f3f84,.,jnr.posix.NlLanginfoTest#testNlLanginfo,false,OD,not_by_generated,,,,,,,passed,passed,,,2,T passed alone and also after the generated test(s)
+out_row_057,jnrposixd9f3f84,.,jnr.posix.SpawnTest#closeInput,false,OD,not_by_generated,,,,,,,passed,passed,,,2,T passed alone and also after the generated test(s)
+out_row_057,jnrposixd9f3f84,.,jnr.posix.SpawnTest#inputFile,false,OD,not_by_generated,,,,,,,passed,passed,,,2,T passed alone and also after the generated test(s)
+out_row_057,jnrposixd9f3f84,.,jnr.posix.SpawnTest#inputPipe,false,OD,not_by_generated,,,,,,,passed,passed,,,2,T passed alone and also after the generated test(s)
+out_row_057,jnrposixd9f3f84,.,jnr.posix.SpawnTest#outputPipe,false,OD,not_by_generated,,,,,,,passed,passed,,,2,T passed alone and also after the generated test(s)
+out_row_057,jnrposixd9f3f84,.,jnr.posix.SpawnTest#validPid,false,OD,not_by_generated,,,,,,,passed,passed,,,2,T passed alone and also after the generated test(s)

@@ -1,0 +1,9 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+liquibase.sqlgenerator.core.AddColumnGenerator_generateSql_2_0_Test#testMultipleColumns,testrunner,100,100,0,0,0,false,
+liquibase.sqlgenerator.core.AddColumnGenerator_generateSql_2_0_Test#testMultipleColumnsBranchUsesColumns,testrunner,100,100,0,0,0,false,
+liquibase.sqlgenerator.core.AddColumnGenerator_generateSql_2_0_Test#testMultipleColumnsEmptyList,testrunner,100,100,0,0,0,false,
+liquibase.sqlgenerator.core.AddColumnGenerator_generateSql_2_0_Test#testMultipleColumnsMySQL,testrunner,100,100,0,0,0,false,
+liquibase.sqlgenerator.core.AddColumnGenerator_generateSql_2_0_Test#testSingleColumn,testrunner,100,100,0,0,0,false,
+liquibase.sqlgenerator.core.AddColumnGenerator_generateSql_2_0_Test#testSingleColumnBranchDelegates,testrunner,100,100,0,0,0,false,
+liquibase.sqlgenerator.core.AddColumnGenerator_generateSql_2_0_Test#testSingleColumnH2,testrunner,100,100,0,0,0,false,
+liquibase.sqlgenerator.core.AddColumnGenerator_generateSql_2_0_Test#testSingleColumnWithRemarksMySQL,testrunner,100,100,0,0,0,false,

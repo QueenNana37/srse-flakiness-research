@@ -1,0 +1,5 @@
+test,type,generated,suspected_generated_polluters
+org.biojava.nbio.structure.ChemCompTest.testChangingProviders,NOD,false,
+org.biojava.nbio.structure.ChemCompTest.testMEA,NOD,false,
+org.biojava.nbio.structure.ChemCompTest.testPRR,NOD,false,
+org.biojava.nbio.structure.io.mmtf.TestMmtfRoundTrip.testStructWithBranchedEntitiesRoundTrip,OD,false,

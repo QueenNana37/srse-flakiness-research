@@ -1,0 +1,5 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.adyen.service.Checkout_payments_0_0_Test#testPaymentsEmptyJsonResponse,testrunner,100,100,0,0,0,false,
+com.adyen.service.Checkout_payments_0_0_Test#testPaymentsHttpClientThrows,testrunner,100,100,0,0,0,false,
+com.adyen.service.Checkout_payments_0_0_Test#testPaymentsNullResponse,testrunner,100,100,0,0,0,false,
+com.adyen.service.Checkout_payments_0_0_Test#testPaymentsSuccess,testrunner,100,100,0,0,0,false,

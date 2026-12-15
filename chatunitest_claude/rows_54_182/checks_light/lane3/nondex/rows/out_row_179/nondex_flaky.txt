@@ -1,0 +1,2 @@
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#requestIsRepeatable
+com.oracle.wls.exporter.domain.MBeanSelector_getRequest_17_0_Test#sameSelectorsProduceSameRequest

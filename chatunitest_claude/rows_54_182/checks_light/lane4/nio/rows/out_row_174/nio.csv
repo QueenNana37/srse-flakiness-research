@@ -1,0 +1,9 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+cz.habarta.typescript.generator.TypeScriptGenerator_generateTypeScript_3_0_Test#testGenerateEmptyInput,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.TypeScriptGenerator_generateTypeScript_3_0_Test#testGenerateEnum,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.TypeScriptGenerator_generateTypeScript_3_0_Test#testGenerateIsDeterministic,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.TypeScriptGenerator_generateTypeScript_3_0_Test#testGenerateModuleOutput,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.TypeScriptGenerator_generateTypeScript_3_0_Test#testGenerateSimpleClass,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.TypeScriptGenerator_generateTypeScript_3_0_Test#testInvalidSettingsMissingJsonLibrary,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.TypeScriptGenerator_generateTypeScript_3_0_Test#testInvalidSettingsMissingOutputKind,testrunner,100,100,0,0,0,false,
+cz.habarta.typescript.generator.TypeScriptGenerator_generateTypeScript_3_0_Test#testPrivateGetVersionViaReflection,testrunner,100,100,0,0,0,false,

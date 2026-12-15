@@ -1,0 +1,12 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_replacesPreviousConfig,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_restPortAccessibleThroughLiveConfiguration,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_setsConfig,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_snakeCaseFalse,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_snakeCaseTrue,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_withInvalidYaml_throws,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_withMultipleSettings,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_withNonMapYaml_throws,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_withQueries_loadsQueries,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_withoutQueries_hasNoQueries,own_junit5_runner,100,100,0,0,0,false,
+com.oracle.wls.exporter.LiveConfiguration_loadFromString_2_0_Test#loadFromString_withoutRestPort_hasNullRestPort,own_junit5_runner,100,100,0,0,0,false,

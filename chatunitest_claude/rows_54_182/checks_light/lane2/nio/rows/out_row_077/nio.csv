@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.biojava.nbio.structure.cluster.SubunitExtractor_extractSubunits_0_0_Test#testAllKept,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.cluster.SubunitExtractor_extractSubunits_0_0_Test#testEmptyStructure,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.cluster.SubunitExtractor_extractSubunits_0_0_Test#testNonProteinChainSkipped,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.cluster.SubunitExtractor_extractSubunits_0_0_Test#testPrivateConstructor,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.cluster.SubunitExtractor_extractSubunits_0_0_Test#testProteinChainWithoutAtomsSkipped,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.cluster.SubunitExtractor_extractSubunits_0_0_Test#testShortChainFiltered,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.cluster.SubunitExtractor_extractSubunits_0_0_Test#testSingleChainKept,testrunner,100,100,0,0,0,false,

@@ -1,0 +1,17 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testAnnotationNotPresent,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testBlankPropertyName,testrunner,100,99,0,0,0,false,PASS;PASS
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testDefaultValueOnMethod,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testDifferentAnnotationNotPresent,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testMethodNotAnnotated,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testNullPropertyName,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testOtherPropertyPresent,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testPropertyNotExist,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_10_0_Test#testValuePresent,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_11_0_Test#testNullPropertyName,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_9_0_Test#testAnnotationAbsentOnClass,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_9_0_Test#testAnnotationAbsentOnMethod,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_9_0_Test#testAnnotationWithoutValueAttribute,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_9_0_Test#testDefaultValueOnMethod,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_9_0_Test#testIntValue,testrunner,100,100,0,0,0,false,
+cn.hutool.core.annotation.AnnotationUtil_getAnnotationValue_9_0_Test#testValuePresent,testrunner,100,100,0,0,0,false,

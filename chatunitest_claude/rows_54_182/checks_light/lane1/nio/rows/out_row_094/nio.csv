@@ -1,0 +1,5 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.streampipes.connect.adapter.model.generic.Parser_parseNEvents_0_0_Test#testParseNEventsGenericException,testrunner,100,100,0,0,0,false,
+org.apache.streampipes.connect.adapter.model.generic.Parser_parseNEvents_0_0_Test#testParseNEventsParseException,testrunner,100,100,0,0,0,false,
+org.apache.streampipes.connect.adapter.model.generic.Parser_parseNEvents_0_0_Test#testParseNEventsSuccessEmpty,testrunner,100,100,0,0,0,false,
+org.apache.streampipes.connect.adapter.model.generic.Parser_parseNEvents_0_0_Test#testParseNEventsSuccessWithEvents,testrunner,100,100,0,0,0,false,

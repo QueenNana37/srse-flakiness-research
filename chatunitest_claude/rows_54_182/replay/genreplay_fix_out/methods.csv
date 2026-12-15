@@ -1,0 +1,17 @@
+id,zip,module,focal,test,outcome
+out_row_036,ormlitecore59309e5,.,com.j256.ormlite.table.SchemaUtils#dropSchema,com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaIgnoreErrorsFalse,passed
+out_row_036,ormlitecore59309e5,.,com.j256.ormlite.table.SchemaUtils#dropSchema,com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaIgnoreErrorsTrue,passed
+out_row_036,ormlitecore59309e5,.,com.j256.ormlite.table.SchemaUtils#dropSchema,com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testDropSchemaNoFieldsThrows,failed
+out_row_036,ormlitecore59309e5,.,com.j256.ormlite.table.SchemaUtils#dropSchema,com.j256.ormlite.table.SchemaUtils_dropSchema_6_0_Test#testPrivateConstructor,passed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testCacheDeltaTooLargeRemoves,passed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testEmptyMap,passed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testLongValueUsesCache,failed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testNullAndEmptyValue,failed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testSameMapReturnsSamePointer,passed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testShortValueNotCached,passed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testTooLongValueThrows,passed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testTooLongValueTruncated,passed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testTooManyEntries,passed
+out_row_083,graphhopper=core=d0b8aad,core,com.graphhopper.search.StringIndex#add,com.graphhopper.search.StringIndex_add_3_0_Test#testTooManyUniqueKeys,passed
+out_row_091,ignite-3=modules+table=19c8a82,modules/table,org.apache.ignite.internal.table.distributed.TableManager#createTableAsync,org.apache.ignite.internal.table.distributed.TableManager_createTableAsync_22_0_Test#createTableAsyncDelegatesAndReleasesLock,failed
+out_row_091,ignite-3=modules+table=19c8a82,modules/table,org.apache.ignite.internal.table.distributed.TableManager#createTableAsync,org.apache.ignite.internal.table.distributed.TableManager_createTableAsync_22_0_Test#createTableAsyncThrowsWhenNodeStopping,passed

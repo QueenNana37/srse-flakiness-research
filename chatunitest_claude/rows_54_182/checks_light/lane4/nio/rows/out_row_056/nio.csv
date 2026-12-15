@@ -1,0 +1,11 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testKnownFieldExplicitValueOverridesDefault,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testKnownFieldReturnsDefaultValue,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testKnownFieldViaAlias,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testKnownFieldWithDropUnknownFieldsTrue,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testKnownFieldWithValue,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testKnownFieldWithoutValueReturnsNull,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testUnknownFieldNotInMapReturnsNull,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testUnknownFieldReturnsNullWhenDropping,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testUnknownFieldReturnsRawValueWhenNotDropping,own_junit5_runner,100,100,0,0,0,false,
+org.apache.nifi.serialization.record.MapRecord_getValue_5_0_Test#testUnknownFieldWithSerializedFormConstructor,own_junit5_runner,100,100,0,0,0,false,

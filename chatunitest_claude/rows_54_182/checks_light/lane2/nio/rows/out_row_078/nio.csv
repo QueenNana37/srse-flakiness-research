@@ -1,0 +1,7 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.biojava.nbio.structure.io.FastaAFPChainConverter_fastaToAfpChain_7_0_Test#testIdenticalAlignment,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.io.FastaAFPChainConverter_fastaToAfpChain_7_0_Test#testLowercaseNullified,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.io.FastaAFPChainConverter_fastaToAfpChain_7_0_Test#testNullSequence1,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.io.FastaAFPChainConverter_fastaToAfpChain_7_0_Test#testNullSequence2,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.io.FastaAFPChainConverter_fastaToAfpChain_7_0_Test#testNullStructure1,testrunner,100,100,0,0,0,false,
+org.biojava.nbio.structure.io.FastaAFPChainConverter_fastaToAfpChain_7_0_Test#testNullStructure2,testrunner,100,100,0,0,0,false,

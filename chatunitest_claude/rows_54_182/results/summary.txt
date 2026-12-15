@@ -1,0 +1,9 @@
+369 generated test methods in 52 files
+  flagged by any check: 50
+  rerun flaky: 5, always failed: 0
+  NonDex flaky: 9
+  NIO: {'false': 362, 'inconclusive': 7}
+  iDFlakies: {'not_run': 88, '-': 265, 'timeout': 13, 'OD': 3}
+  od_confirm categories: {'not_by_generated': 98, 'not_reproduced': 3}
+  od_recheck categories: {'not_by_generated': 10}
+-> /home/hanka/ctu_work/chatunitest_claude_package/out_checks_subset/summary_all.csv, od_confirm_all.csv, od_recheck_all.csv

@@ -1,0 +1,5 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.sonar.php.metrics.ExecutableLineVisitor_getExecutableLines_2_0_Test#control_flow_statements,testrunner,100,100,0,0,0,false,
+org.sonar.php.metrics.ExecutableLineVisitor_getExecutableLines_2_0_Test#empty_file_has_no_executable_lines,testrunner,100,100,0,0,0,false,
+org.sonar.php.metrics.ExecutableLineVisitor_getExecutableLines_2_0_Test#expression_statements_are_executable,testrunner,100,100,0,0,0,false,
+org.sonar.php.metrics.ExecutableLineVisitor_getExecutableLines_2_0_Test#same_instance_returned,testrunner,100,100,0,0,0,false,

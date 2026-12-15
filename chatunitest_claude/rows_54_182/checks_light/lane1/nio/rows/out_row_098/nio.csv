@@ -1,0 +1,10 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testEmptyList,testrunner,100,100,0,0,0,false,
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testEmptyRegexMatchesAll,testrunner,100,100,0,0,0,false,
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testIncludeSubResults,testrunner,100,100,0,0,0,false,
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testIncludeSubResultsNonMatchingParent,testrunner,100,100,0,0,0,false,
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testIncludeSubResultsWithNoSubResults,testrunner,100,100,0,0,0,false,
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testLogsDisabled,testrunner,100,100,0,0,0,false,
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testMatchingLabelWithoutSubResults,testrunner,100,100,0,0,0,false,
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testMixedLabels,testrunner,100,100,0,0,0,false,
+org.datadog.jmeter.plugins.DatadogBackendClient_handleSampleResults_4_0_Test#testNonMatchingLabelIsSkipped,testrunner,100,100,0,0,0,false,

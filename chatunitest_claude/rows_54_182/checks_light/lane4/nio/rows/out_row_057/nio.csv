@@ -1,0 +1,8 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+jnr.posix.POSIX_getgroups_145_0_Test#testGetgroupsConsistentWithSizedVariant,testrunner,100,100,0,0,0,false,
+jnr.posix.POSIX_getgroups_145_0_Test#testGetgroupsNativeReturnsNonNull,testrunner,100,100,0,0,0,false,
+jnr.posix.POSIX_getgroups_145_0_Test#testGetgroupsRepeatable,testrunner,100,100,0,0,0,false,
+jnr.posix.POSIX_getgroups_145_0_Test#testGetgroupsViaProxyEmpty,testrunner,100,100,0,0,0,false,
+jnr.posix.POSIX_getgroups_145_0_Test#testGetgroupsViaProxyNonEmpty,testrunner,100,100,0,0,0,false,
+jnr.posix.POSIX_getgroups_145_0_Test#testGetgroupsViaProxyNull,testrunner,100,100,0,0,0,false,
+jnr.posix.POSIX_getgroups_145_0_Test#testGetgroupsViaReflection,testrunner,100,100,0,0,0,false,

@@ -1,0 +1,12 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testAllEntriesSkipped,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testEmptyParams,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testEmptyValue,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testMultipleParams,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testNullKeySkipped,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testNullParams,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testNullValueSkipped,testrunner,100,99,0,0,0,false,PASS;PASS
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testPrivateConstructor,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testSingleParam,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testSpaceEncodedAsPercent20,testrunner,100,100,0,0,0,false,
+cn.hippo4j.common.toolkit.http.HttpUtil_buildUrl_13_0_Test#testSpecialCharsEncoded,testrunner,100,100,0,0,0,false,

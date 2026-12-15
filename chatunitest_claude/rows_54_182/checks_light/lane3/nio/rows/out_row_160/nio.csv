@@ -1,0 +1,13 @@
+test,nio_method,iterations,pass,failure,error,not_twice,nio,example
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildCustomType,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildSql92EmptySubString,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildSql92NullSubString,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildSql92Valid,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildTagEmptySubString,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildTagLeadingSeparator,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildTagNullSubString,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildTagSplitError,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildTagSubAll,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildTagWithBlankTags,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildWithNullType,testrunner,100,100,0,0,0,false,
+org.apache.rocketmq.common.filter.FilterAPI_build_3_0_Test#testBuildWithTagType,testrunner,100,100,0,0,0,false,
